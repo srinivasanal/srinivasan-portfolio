@@ -1,16 +1,19 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Cloud, Workflow, Terminal, Code2, Database, Wrench, Sparkles } from 'lucide-react';
+import { Cloud, Workflow, Terminal, Network, Headphones, Code2, Database, Wrench, Sparkles, UserCheck } from 'lucide-react';
 import { skillCategories } from '../data/portfolioData';
 
 const iconMap = {
   Cloud,
   Workflow,
   Terminal,
+  Network,
+  Headphones,
   Code2,
   Database,
   Wrench,
-  Sparkles
+  Sparkles,
+  UserCheck
 };
 
 function TiltSkillCard({ category, index }) {

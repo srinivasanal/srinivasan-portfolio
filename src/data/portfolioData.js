@@ -2,6 +2,7 @@ export const profile = {
   name: 'SRINIVASAN',
   displayName: 'Srinivasan',
   title: 'Cloud & DevOps Engineer',
+  secondaryTitle: 'Technical Support • IT Support • Service Desk',
   intro:
     'Building reliable cloud infrastructure, automating deployments, and exploring innovative technology solutions.',
   objective:
@@ -46,24 +47,49 @@ export const skillCategories = [
   },
   {
     id: 'os',
-    title: 'Operating Systems',
+    title: 'Operating Systems & System Admin',
     icon: 'Terminal',
     accent: 'from-[#1D4ED8] to-[#22D3EE]',
     items: [
+      'Windows',
       'Linux',
       'User and Group Management',
       'File Permissions',
       'Package Management',
+      'Software Installation',
       'System Services',
+      'System Monitoring',
       'Performance Monitoring'
     ]
   },
   {
+    id: 'networking',
+    title: 'Networking',
+    icon: 'Network',
+    accent: 'from-[#0284C7] to-[#22D3EE]',
+    items: ['TCP/IP', 'DNS', 'DHCP', 'HTTP/HTTPS', 'VPN', 'LAN/WAN']
+  },
+  {
+    id: 'it-support',
+    title: 'IT Support & Troubleshooting',
+    icon: 'Headphones',
+    accent: 'from-[#2563EB] to-[#06B6D4]',
+    items: [
+      'Hardware & Software Troubleshooting',
+      'Network Connectivity Issues',
+      'System Error Resolution',
+      'Desktop Support',
+      'Remote Desktop',
+      'SSH',
+      'Windows Remote Assistance'
+    ]
+  },
+  {
     id: 'scripting',
-    title: 'Programming & Scripting',
+    title: 'Programming & Command Line',
     icon: 'Code2',
     accent: 'from-[#2563EB] to-[#38BDF8]',
-    items: ['Python', 'Shell Scripting']
+    items: ['Python', 'Shell Scripting', 'Linux Commands', 'Windows CMD', 'PowerShell']
   },
   {
     id: 'database',
@@ -96,6 +122,17 @@ export const skillCategories = [
       'Canva AI',
       'GitHub Copilot',
       'Gamma'
+    ]
+  },
+  {
+    id: 'professional',
+    title: 'Professional Skills',
+    icon: 'UserCheck',
+    accent: 'from-[#1D4ED8] to-[#38BDF8]',
+    items: [
+      'Time Management and Task Prioritization',
+      'Problem-Solving and Analytical Thinking',
+      'Willingness to Learn New Technologies'
     ]
   }
 ];

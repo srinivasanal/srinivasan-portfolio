@@ -33,6 +33,10 @@ export default function Hero() {
             {profile.title}
           </p>
 
+          <p className="mt-2 font-mono text-xs font-medium tracking-wide text-[#C2D4E8]/85 sm:text-sm">
+            {profile.secondaryTitle}
+          </p>
+
           <p className="mt-6 max-w-xl text-base leading-relaxed text-[#C2D4E8] sm:text-lg">
             {profile.intro}
           </p>
