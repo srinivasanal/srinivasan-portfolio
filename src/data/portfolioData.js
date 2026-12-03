@@ -24,7 +24,7 @@ export const profile = {
   ],
   verifiedStats: [
     { label: 'Hands-On Projects', value: '5', detail: '4 Cloud/DevOps + 1 AI/ML' },
-    { label: 'Industry Internships', value: '3', detail: '8 Months Combined' },
+    { label: 'Industry Internships', value: '3', detail: '5 Months Combined' },
     { label: 'Certifications', value: '3', detail: 'Cloud, DevOps & Networking' },
     { label: 'B.E. CSE CGPA', value: '7.6', detail: 'Class of 2026' }
   ]
@@ -230,7 +230,7 @@ export const internships = [
     role: 'Cloud Computing & DevOps Intern',
     company: 'Qubinex Smart IT Solutions',
     year: '2026',
-    duration: '6 Months',
+    duration: '3 Months',
     responsibilities: [
       'Gained hands-on experience with AWS cloud services, Linux administration, Docker containerization, and cloud infrastructure management.',
       'Developed an understanding of CI/CD pipelines, automated deployment workflows, system troubleshooting, and DevOps practices.'
